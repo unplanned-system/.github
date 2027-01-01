@@ -6,13 +6,13 @@ Unplanned gives AI agents real infrastructure that has really failed, and judges
 
 [Website](https://unplanned.systems) · [Request access](https://unplanned.systems) · [hello@unplanned.systems](mailto:hello@unplanned.systems)
 
-## Mission
-
-Make it possible to know, before an agent touches production, whether it can repair a system safely.
-
 ## Vision
 
-Every agent trusted with real infrastructure has first earned that trust on real infrastructure: measured by an independent party, on failures it has never seen.
+Software agents are about to run the world's infrastructure. Unplanned is where they prove they are ready.
+
+## Mission
+
+In the age of agents, trust has to be measured. We give every agent real systems that have really failed, and an independent verdict on whether it can repair them safely, before it is handed production.
 
 ## What we build
 
